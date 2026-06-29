@@ -59,7 +59,19 @@ Answer + Source Document
 
 ## 📸 Screenshots
 
-(Add screenshots here)
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home](images/home.png)
+
+### 📄 PDF Upload
+
+![Upload](images/upload.png)
+
+### 🤖 AI Answer
+
+![Answer](images/answer.png)
 
 ---
 
